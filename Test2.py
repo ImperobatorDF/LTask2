@@ -1,0 +1,11 @@
+from customtkinter import *
+window = CTk()
+window.geometry("400x400")
+window.title("Task2")
+textbox = CTkTextbox(window, 380, 280)
+textbox.pack(pady=10)
+entry = CTkEntry(window, 380)
+entry.pack(pady=10)
+button = CTkButton(window, text="Клік")
+button.pack()
+window.mainloop()
